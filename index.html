@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brochure de Servicios - Juan Florido | Comunicador Social & Periodista</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            500: '#6366f1',
+                            600: '#024aff',
+                            700: '#024aff',
+                            900: '#312e81',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white !important; color: black !important; }
+            .print-break-inside-avoid { break-inside: avoid; }
+            .shadow-xl, .shadow-2xl, .shadow-lg, .shadow-sm { box-shadow: none !important; border: 1px solid #e5e7eb; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navbar / Actions -->
+    <header class="no-print sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-9 h-9 bg-brand-600 rounded-lg flex items-center justify-center text-white font-bold text-base tracking-wider">
+                    JF
+                </div>
+                <div>
+                    <span class="font-bold text-slate-900 tracking-tight block text-sm sm:text-base leading-none">Juan Florido</span>
+                    <span class="text-xs text-slate-500 font-medium hidden sm:inline">Comunicador Social & Periodista</span>
+                </div>
+            </div>
+            <div class="flex items-center space-x-3">
+                <button onclick="window.print()" class="flex items-center space-x-2 px-3.5 py-2 text-xs sm:text-sm font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors">
+                    <i data-lucide="printer" class="w-4 h-4"></i>
+                    <span>Imprimir / PDF</span>
+                </button>
+                <a href="#contacto" class="flex items-center space-x-2 px-4 py-2 text-xs sm:text-sm font-medium text-white bg-brand-600 hover:bg-brand-700 rounded-lg shadow-sm hover:shadow transition-all">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                    <span>Contactar</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-16 md:py-20 bg-gradient-to-b from-brand-50/60 to-slate-50 overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-brand-100 text-brand-700 mb-6">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                Comunicación Estratégica & Periodismo Digital
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 tracking-tight mb-6 leading-tight">
+                Impulsa la voz de tu marca en el <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-600">ecosistema digital</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8 leading-relaxed">
+                Estrategias de comunicación con rigor periodístico para emprendedores, empresas y marcas que buscan autoridad, conexión real y resultados medibles.
+            </p>
+
+            <!-- Pillars / Value Prop Quick Icons -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mt-10 text-left">
+                <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                    <i data-lucide="newspaper" class="w-6 h-6 text-brand-600 mb-2"></i>
+                    <h3 class="font-bold text-slate-900 text-sm">Storytelling Riguroso</h3>
+                    <p class="text-xs text-slate-500 mt-1">Enfoque periodístico para ganar credibilidad.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                    <i data-lucide="share-2" class="w-6 h-6 text-brand-600 mb-2"></i>
+                    <h3 class="font-bold text-slate-900 text-sm">Estrategia Multicanal</h3>
+                    <p class="text-xs text-slate-500 mt-1">Redes, blogs, prensa y newsletters.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                    <i data-lucide="target" class="w-6 h-6 text-brand-600 mb-2"></i>
+                    <h3 class="font-bold text-slate-900 text-sm">Posicionamiento</h3>
+                    <p class="text-xs text-slate-500 mt-1">Diferenciación y reputación de marca.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                    <i data-lucide="trending-up" class="w-6 h-6 text-brand-600 mb-2"></i>
+                    <h3 class="font-bold text-slate-900 text-sm">Impacto & Medición</h3>
+                    <p class="text-xs text-slate-500 mt-1">Métricas enfocadas en objetivos reales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Value Proposition -->
+    <section id="sobre-mi" class="py-14 bg-white border-y border-slate-200/60">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <!-- Foto de Juan Florido -->
+                <div class="w-full md:w-1/3 text-center md:text-left shrink-0">
+                    <div class="relative inline-block">
+                        <img src="1787258473953.jpeg" 
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400';" 
+                             alt="Juan Florido - Comunicador Social y Periodista" 
+                             class="w-52 h-52 md:w-64 md:h-64 rounded-2xl object-cover shadow-xl mx-auto border-4 border-white">
+                        <div class="absolute -bottom-3 -right-3 bg-brand-600 text-white p-2.5 rounded-xl shadow-md">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Texto de presentación -->
+                <div class="w-full md:w-2/3">
+                    <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4 leading-snug">
+                        ¿Por qué trabajar con las comunicaciones en el mundo digital?
+                    </h2>
+                    <p class="text-slate-600 mb-4 leading-relaxed text-base">
+                        En un entorno saturado de ruido y publicidad agresiva, la audiencia busca autenticidad y valor real.
+                    </p>
+                    <p class="text-slate-700 mb-4 leading-relaxed text-base font-medium">
+                        ¡Hola! Soy Juan Florido, comunicador social y periodista, aplico técnicas de investigación, redacción clara y análisis de audiencias para que tu mensaje no solo se escuche, sino que genere confianza y acción.
+                    </p>
+                    <p class="text-slate-600 mb-6 leading-relaxed text-base">
+                        Transformo datos complejos y la visión de tu negocio en historias potentes adaptadas al formato exacto que exigen los medios digitales actuales.
+                    </p>
+                    <a href="#portafolio" class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-xl shadow-sm transition-all text-sm">
+                        <span>Revisa mi Portafolio</span>
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Services Section -->
+    <section id="portafolio" class="py-16 md:py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100">
+                    Opciones Disponibles
+                </span>
+                <h2 class="text-3xl font-bold text-slate-900 mt-3 mb-3">Portafolio de Servicios</h2>
+                <p class="text-slate-600 text-base">
+                    Cuatro alternativas flexibles diseñadas para adaptarse a la etapa actual de tu marca, desde la estructuración del mensaje hasta la gestión integral de medios.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- OPCIÓN 1 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-all flex flex-col justify-between print-break-inside-avoid relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-brand-50 rounded-bl-full -z-0"></div>
+                    <div class="relative z-10">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="p-3 bg-brand-100 text-brand-600 rounded-xl">
+                                <i data-lucide="compass" class="w-6 h-6"></i>
+                            </span>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 bg-slate-100 px-3 py-1 rounded-full">Opción 01</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Diagnóstico & Estrategia de Voz Digital</h3>
+                        <p class="text-slate-500 text-sm mb-6">Ideal para emprendedores y marcas que necesitan definir qué decir, cómo expresarlo y diferenciarse.</p>
+                        
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">¿Qué incluye?</h4>
+                            <ul class="space-y-2.5 text-sm text-slate-600">
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Auditoría de presencia digital actual y análisis de competencia.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Definición del Manual de Tono y Línea Editorial de marca.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Mapa de pilares de contenido para redes sociales y web.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Sesión 1 a 1 de entrega y capacitación estratégica (2 hrs).</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" onclick="setServicePreference('Diagnóstico & Estrategia de Voz Digital')" class="no-print block text-center py-2.5 px-4 rounded-xl border border-brand-600 text-brand-600 font-semibold text-sm hover:bg-brand-50 transition-colors">
+                        Solicitar esta alternativa
+                    </a>
+                </div>
+
+                <!-- OPCIÓN 2 -->
+                <div class="bg-white rounded-2xl p-8 border-2 border-brand-600 shadow-lg relative flex flex-col justify-between print-break-inside-avoid">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-brand-600 text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
+                        Más Solicitado
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="p-3 bg-brand-600 text-white rounded-xl">
+                                <i data-lucide="pen-tool" class="w-6 h-6"></i>
+                            </span>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full">Opción 02</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Creación de Contenidos & Storytelling Mensual</h3>
+                        <p class="text-slate-500 text-sm mb-6">Para marcas que buscan mantener una presencia activa, constante y periodísticamente atractiva.</p>
+                        
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">¿Qué incluye?</h4>
+                            <ul class="space-y-2.5 text-sm text-slate-600">
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Planificación y calendario editorial mensual.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Redacción periodística / Copywriting para redes (LinkedIn, Instagram, etc.).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Guiones persuasivos para videos cortos (Reels, TikTok, YouTube).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>2 Artículos de Blog / Newsletter de análisis o liderazgo de opinión.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" onclick="setServicePreference('Creación de Contenidos & Storytelling Mensual')" class="no-print block text-center py-2.5 px-4 rounded-xl bg-brand-600 text-white font-semibold text-sm hover:bg-brand-700 transition-colors shadow-sm">
+                        Solicitar esta alternativa
+                    </a>
+                </div>
+
+                <!-- OPCIÓN 3 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-all flex flex-col justify-between print-break-inside-avoid relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-brand-50 rounded-bl-full -z-0"></div>
+                    <div class="relative z-10">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="p-3 bg-brand-100 text-brand-600 rounded-xl">
+                                <i data-lucide="radio" class="w-6 h-6"></i>
+                            </span>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 bg-slate-100 px-3 py-1 rounded-full">Opción 03</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Relaciones Públicas & Prensa Digital (PR)</h3>
+                        <p class="text-slate-500 text-sm mb-6">Orientado a empresas que desean construir autoridad, ganar presencia en medios y gestionar su reputación.</p>
+                        
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">¿Qué incluye?</h4>
+                            <ul class="space-y-2.5 text-sm text-slate-600">
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Redacción y diseño de boletines de prensa periodísticos.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Gestión de difusión con periodistas, portales digitales y blogs del sector.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Elaboración de Media Kit corporativo o de vocero oficial.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Protocolo básico de respuesta y gestión de comunicación en crisis.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" onclick="setServicePreference('Relaciones Públicas & Prensa Digital (PR)')" class="no-print block text-center py-2.5 px-4 rounded-xl border border-brand-600 text-brand-600 font-semibold text-sm hover:bg-brand-50 transition-colors">
+                        Solicitar esta alternativa
+                    </a>
+                </div>
+
+                <!-- OPCIÓN 4 -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-all flex flex-col justify-between print-break-inside-avoid relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-brand-50 rounded-bl-full -z-0"></div>
+                    <div class="relative z-10">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="p-3 bg-brand-100 text-brand-600 rounded-xl">
+                                <i data-lucide="layers" class="w-6 h-6"></i>
+                            </span>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 bg-slate-100 px-3 py-1 rounded-full">Opción 04</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Consultoría & Acompañamiento 360°</h3>
+                        <p class="text-slate-500 text-sm mb-6">Solución integral llave en mano como Director de Comunicación (CCO) externo para tu empresa.</p>
+                        
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">¿Qué incluye?</h4>
+                            <ul class="space-y-2.5 text-sm text-slate-600">
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Estrategia integral + Gestión de Contenidos + PR Digital.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Supervisión y dirección de equipos internos de marketing/diseño.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Coaching en vocería y habilidades de comunicación para directivos.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-600 shrink-0 mt-0.5"></i>
+                                    <span>Reportes mensuales de KPIs y métricas de alcance/reputación.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" onclick="setServicePreference('Consultoría & Acompañamiento 360°')" class="no-print block text-center py-2.5 px-4 rounded-xl border border-brand-600 text-brand-600 font-semibold text-sm hover:bg-brand-50 transition-colors">
+                        Solicitar esta alternativa
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology -->
+    <section class="py-12 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-2xl font-bold text-slate-900 text-center mb-10">Metodología de Trabajo</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="text-center p-4">
+                    <div class="w-10 h-10 bg-brand-100 text-brand-600 font-bold rounded-full flex items-center justify-center mx-auto mb-3">1</div>
+                    <h3 class="font-bold text-slate-900 text-sm mb-1">Inmersión</h3>
+                    <p class="text-xs text-slate-500">Reunión inicial para comprender la esencia de tu negocio y objetivos.</p>
+                </div>
+                <div class="text-center p-4">
+                    <div class="w-10 h-10 bg-brand-100 text-brand-600 font-bold rounded-full flex items-center justify-center mx-auto mb-3">2</div>
+                    <h3 class="font-bold text-slate-900 text-sm mb-1">Estrategia</h3>
+                    <p class="text-xs text-slate-500">Diseño del plan de contenidos, tono y canales clave a priorizar.</p>
+                </div>
+                <div class="text-center p-4">
+                    <div class="w-10 h-10 bg-brand-100 text-brand-600 font-bold rounded-full flex items-center justify-center mx-auto mb-3">3</div>
+                    <h3 class="font-bold text-slate-900 text-sm mb-1">Producción</h3>
+                    <p class="text-xs text-slate-500">Investigación, redacción y creación rigurosa de las piezas.</p>
+                </div>
+                <div class="text-center p-4">
+                    <div class="w-10 h-10 bg-brand-100 text-brand-600 font-bold rounded-full flex items-center justify-center mx-auto mb-3">4</div>
+                    <h3 class="font-bold text-slate-900 text-sm mb-1">Evaluación</h3>
+                    <p class="text-xs text-slate-500">Análisis de impacto y ajustes continuos para optimizar resultados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-16 md:py-20 bg-slate-900 text-white relative">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                
+                <!-- Contact Info -->
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/20 text-brand-300 mb-4">
+                        ¿Hablamos?
+                    </span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Transformemos la comunicación de tu marca</h2>
+                    <p class="text-slate-400 mb-8 leading-relaxed text-sm md:text-base">
+                        Agendemos una llamada diagnóstica sin compromiso para analizar cuál de las 4 alternativas se adapta mejor a las metas actuales de tu proyecto.
+                    </p>
+
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-brand-400 shrink-0">
+                                <i data-lucide="user" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">Consultor / Comunicador</p>
+                                <p class="font-semibold text-white">Juan Florido</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-brand-400 shrink-0">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">Correo Electrónico</p>
+                                <a href="mailto:jmfloridotorres@gmail.com" class="font-semibold text-white hover:underline">jmfloridotorres@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-brand-400 shrink-0">
+                                <i data-lucide="phone" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">Teléfono / WhatsApp</p>
+                                <a href="https://wa.me/56949108842" target="_blank" class="font-semibold text-white hover:underline">+56949108842</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-brand-400 shrink-0">
+                                <i data-lucide="globe" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">Sitio Web / Portafolio</p>
+                                <a href="https://juanflorido.co" target="_blank" class="font-semibold text-white hover:underline">juanflorido.co</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-slate-800/80 p-6 md:p-8 rounded-2xl border border-slate-700 backdrop-blur-sm no-print">
+                    <h3 class="text-lg font-bold mb-4 text-white">Envía un mensaje directo a Juan</h3>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-xs text-slate-300 font-medium mb-1">Nombre completo / Empresa</label>
+                            <input type="text" required placeholder="Ej. María Pérez - Startup Tech" class="w-full px-3.5 py-2.5 bg-slate-900/80 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 font-medium mb-1">Correo electrónico</label>
+                            <input type="email" required placeholder="maria@tuempresa.com" class="w-full px-3.5 py-2.5 bg-slate-900/80 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 font-medium mb-1">Servicio de interés</label>
+                            <select id="serviceSelect" class="w-full px-3.5 py-2.5 bg-slate-900/80 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-brand-500 transition-colors">
+                                <option value="Diagnóstico & Estrategia de Voz Digital">Opción 1: Diagnóstico & Estrategia</option>
+                                <option value="Creación de Contenidos & Storytelling Mensual">Opción 2: Contenidos & Storytelling Mensual</option>
+                                <option value="Relaciones Públicas & Prensa Digital (PR)">Opción 3: Relaciones Públicas & Prensa</option>
+                                <option value="Consultoría & Acompañamiento 360°">Opción 4: Consultoría Integral 360°</option>
+                                <option value="Consulta General">Consulta general u personalizada</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 font-medium mb-1">¿En qué consiste tu proyecto?</label>
+                            <textarea rows="3" required placeholder="Cuéntame brevemente sobre tu negocio y tus metas..." class="w-full px-3.5 py-2.5 bg-slate-900/80 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 transition-colors resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 bg-brand-600 hover:bg-brand-500 text-white font-semibold rounded-lg text-sm shadow-md transition-all flex items-center justify-center gap-2">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                    
+                    <!-- Confirmation Box -->
+                    <div id="formSuccess" class="hidden p-4 bg-emerald-900/50 border border-emerald-500/50 rounded-lg text-center mt-4 text-emerald-200 text-sm">
+                        <i data-lucide="check-circle" class="w-6 h-6 mx-auto mb-2 text-emerald-400"></i>
+                        ¡Gracias por contactarme! Responderé a tu mensaje en menos de 24 horas.
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="mt-16 pt-8 border-t border-slate-800 text-center text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>© <span id="year"></span> Juan Florido. Todos los derechos reservados. Comunicador Social & Periodista.</p>
+                <div class="flex space-x-4">
+                    <a href="https://juanflorido.co" target="_blank" class="hover:text-slate-300 transition-colors">juanflorido.co</a>
+                    <a href="https://wa.me/56949108842" target="_blank" class="hover:text-slate-300 transition-colors">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Set Dynamic Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Service Selection Pre-fill
+        function setServicePreference(serviceName) {
+            const select = document.getElementById('serviceSelect');
+            if (select) {
+                select.value = serviceName;
+            }
+        }
+
+        // Form Submit Simulation
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const form = document.getElementById('contactForm');
+            const successMsg = document.getElementById('formSuccess');
+            
+            form.classList.add('hidden');
+            successMsg.classList.remove('hidden');
+            
+            setTimeout(() => {
+                form.reset();
+                form.classList.remove('hidden');
+                successMsg.classList.add('hidden');
+            }, 6000);
+        }
+    </script>
+</body>
+</html>
